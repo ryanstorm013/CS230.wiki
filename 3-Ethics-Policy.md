@@ -14,22 +14,31 @@ At TechInovations we understand that our customers suffer from disabilities that
 
 ##  3.B. Board
 
-Jessica Ponce: https://www.linkedin.com/in/jessica-ponce/
+### Jessica Ponce: 
+
+https://www.linkedin.com/in/jessica-ponce/
+
 Graduated from the University of Santa Clara Leavey School of Business with a bachelor's degree of Science in Commerce, Emphasis in finance. Jessica is an expert with more than 20 years of experience at building relationships between companies and their partners.
 
-Person's relevant technology and/or ethics expertise
+**Person's relevant technology and/or ethics expertise**
 Jessica and Mynor worked together at Okta where Jessica was Mynor’s manager. Moreover, Jessica was Responsible for the strategy, development and adoption of the Okta Partner Connect program which was recognized by the CRN 2021 Partner Program Guide included 5-Star partner programs from leading cybersecurity technology vendors. The fact Jessica has so many years of experience building successful relationships with customers especially those interested in cybersecurity shows she is transparent and communicates with accuracy, which makes her the ideal candidate to occupy one of our positions as a board ethics director. Jessica will be in charge of creating policies and contracts that reflect with accuracy what the company will and will not do with our customer’s data
 
 
-Jon Seton: https://www.linkedin.com/in/jonathonseton/
+### Jon Seton: 
+
+https://www.linkedin.com/in/jonathonseton/
+
 Graduated from the university of Redlands with a bachelors degree in Business Administration and a bachelor's degree in Computer Science, Jon is a partner alliance manager with more than 8 years working at Okta, a cloud security company that is among the 500 fortune companies in the US. Jon and Mynor worked together at Okta where they both manage the Okta partner portal.
 
-Person's relevant technology and/or ethics expertise
+**Person's relevant technology and/or ethics expertise**
 Jon computer science and business administration expertise make him the ideal candidate to occupy a position among our ethics directors board. During his time at Okta Mynor witnesses the amount of clients Jon had to screen, accepting some and discarding those that did not meet the standard. Moreover, Jon was also in charge of managing the Okta partner portal which was a system that managed partner data using Salesforce. Therefore at TechInovations, Jon will be given the responsibility of securing our customers data by managing our large language models.
 
 
-Nathan Wiehe: https://www.linkedin.com/in/nathanwiehe/
+### Nathan Wiehe: 
+
+https://www.linkedin.com/in/nathanwiehe/
+
 Graduated from Grand Valley State University with a bachelors in Computer Information Systems, Nathan is an information technology executive with expertise in computer programming and also sales.
 
-Person's relevant technology and/or ethics expertise
+**Person's relevant technology and/or ethics expertise**
 Nathan and Mynor worked together at Okta, a company for which Nathan worked for more than 3 years and managed the North American Alliance Presales Solution Engineers. Natha’s vast expertise in technology sales experience makes him an ideal candidate to occupy a position as director of ethics board at TechInovations. Nathan will be in charge of making our products accessible and assessing what reasonable discounts could be to keep a balance on accessibility and generating revenue. 
