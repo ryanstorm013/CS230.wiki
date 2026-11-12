@@ -1,4 +1,4 @@
-# 3.A. Core Items:
+##  3.A. Core Items:
 
 AI Accuracy and accountability: One of the pillars that hold TechInovatio’s code of ethics is transparency and accountability. Hence, at TechInovations we mean what we say and say what we mean, for instance, one of our policies is not to use deceiving language in order to “legally” obtain any sort of goods belonging to our customers specially their data. This policy creates an atmosphere of trust among our customers and protects the company from ever having to face legal and embarrassing disputes as in the case of Visio[2]. However, as pointed out by Sara Baase and Timothy M. Henry in their book: A Gift of Fire: “Most computer applications, … are so complex that it is virtually impossible to produce programs with no errors”[5]. Therefore, our company is prepared to take accountability for any failures pertaining to our products, including TechLenze, taking ACM rule A1.06 as our foundation.
 
@@ -12,7 +12,7 @@ Two core values at TechInovations are security and honesty, therefore, one of ou
 At TechInovations we understand that our customers suffer from disabilities that may hinder them from having the means to pay for expensive products. Therefore, one of our policies is to make our products more accessible by giving discounts while also providing payment option plans. TechInovations understand that giving discounts reduces revenue which is essential to keep our company in business therefore we plan to give discounts only to customers who consent to share their data with the promise that we will retain the data under high security and that we will only use it to training our AI large language models to continue enhancing and making our products more helpful. It is only important to mention that our LLM will only collect data that is not sensitive or intimate in nature which will turn out to be beneficial for our customers as they will not have to be worried in the case of a cyber attack.
 
 
-# 3.B. Board
+##  3.B. Board
 
 Jessica Ponce: https://www.linkedin.com/in/jessica-ponce/
 Graduated from the University of Santa Clara Leavey School of Business with a bachelor's degree of Science in Commerce, Emphasis in finance. Jessica is an expert with more than 20 years of experience at building relationships between companies and their partners.
