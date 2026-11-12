@@ -10,7 +10,7 @@
   - [[OKR 2|1.C.2-OKR-2]]
   - [[OKR 3|1.C.3-OKR-3]]
 
-[[2: Cultural Policy|2-Cultural-Policy]]
-[[3: Ethics Policy|3-Ethics-Policy]]
-[[4: YouTube Presentation|4-YouTube-Presentation]]
-[[5: References|5-References]]
+- [[2: Cultural Policy|2-Cultural-Policy]]
+- [[3: Ethics Policy|3-Ethics-Policy]]
+- [[4: YouTube Presentation|4-YouTube-Presentation]]
+- [[5: References|5-References]]
