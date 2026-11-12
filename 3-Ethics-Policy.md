@@ -1,9 +1,9 @@
-##  3.A. Core Items:
+##  3.A. Core Items
 
 AI Accuracy and accountability: One of the pillars that hold TechInovatio’s code of ethics is transparency and accountability. Hence, at TechInovations we mean what we say and say what we mean, for instance, one of our policies is not to use deceiving language in order to “legally” obtain any sort of goods belonging to our customers specially their data. This policy creates an atmosphere of trust among our customers and protects the company from ever having to face legal and embarrassing disputes as in the case of Visio[2]. However, as pointed out by Sara Baase and Timothy M. Henry in their book: A Gift of Fire: “Most computer applications, … are so complex that it is virtually impossible to produce programs with no errors”[5]. Therefore, our company is prepared to take accountability for any failures pertaining to our products, including TechLenze, taking ACM rule A1.06 as our foundation.
 
 
-Data collection and consent:
+### Data collection and consent
 
 Two core values at TechInovations are security and honesty, therefore, one of our most important policies is to be transparent regarding the data collected by TechLenz from our customers and also treating this data with a high standard of security and confidentiality . In order to enforce this policy, TechInovations have decided to take a deontological stance when interacting with our customers and stakeholders. As described by philosopher Immanuel Kant “One must never treat people as merely means to ends, but rather as ends in themselves”[5]. Treating our customers and stakeholders as ends will avoid TechInovations from adapting abusive policies or decisions which could lead our company to lawsuits and distrust among the public in general. This policy inspired our decision to train TechLenz not to collect any type of sensitive or intimate data for human revision unless with the permission of our customers and for the purpose of law investigations or emergency services.
 
@@ -27,8 +27,6 @@ Graduated from the university of Redlands with a bachelors degree in Business Ad
 Person's relevant technology and/or ethics expertise
 Jon computer science and business administration expertise make him the ideal candidate to occupy a position among our ethics directors board. During his time at Okta Mynor witnesses the amount of clients Jon had to screen, accepting some and discarding those that did not meet the standard. Moreover, Jon was also in charge of managing the Okta partner portal which was a system that managed partner data using Salesforce. Therefore at TechInovations, Jon will be given the responsibility of securing our customers data by managing our large language models.
 
-
- 
 
 Nathan Wiehe: https://www.linkedin.com/in/nathanwiehe/
 Graduated from Grand Valley State University with a bachelors in Computer Information Systems, Nathan is an information technology executive with expertise in computer programming and also sales.
